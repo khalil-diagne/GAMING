@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: monprojet-expo
+    runtime: node
+    buildCommand: npm install && npm run build
+    startCommand: npm run serve
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: EXPO_USE_FAST_RESOLVER
+        value: "true"

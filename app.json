@@ -46,3 +46,12 @@
     }
   }
 }
+{
+  "expo": {
+    "name": "monprojet",
+    "slug": "monprojet",
+    "web": {
+      "bundler": "webpack"
+    }
+  }
+}
